@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:05:59+08:00",
+ "updated": "2026-12-04T19:07:45+08:00",
  "routes": [],
  "error": "抓取失敗:無法連線到高公局(https://tisvcloud.freeway.gov.tw/history/motc20/LiveTraffic.xml):<urlopen error timed out>。可能是對方擋海外 IP 或網站暫時無回應。"
 }
